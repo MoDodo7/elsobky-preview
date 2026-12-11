@@ -856,7 +856,7 @@
       ${state.present ? `
       <div class="present-panel">
         <div class="present-head">
-          <div><b>هويات المتجر — 7 اتجاهات</b><span>كل هوية بلوجو مختلف من اللي بعتّهم</span></div>
+          <div><b>7 تصاميم للمتجر</b><span>كل تصميم بلوجو مختلف من اللي بعتّهم</span></div>
           <button class="present-close" data-present-toggle aria-label="إغلاق">${icon('close', 'ic--sm')}</button>
         </div>
         <div class="present-grid">
@@ -880,7 +880,7 @@
         <span class="dots">
           <i style="background:#0f8a4b"></i><i style="background:#0b0b0b"></i><i style="background:#c8102e"></i><i style="background:#d4af37"></i><i style="background:#f97316"></i><i style="background:#c9a45c"></i><i style="background:#12294a"></i>
         </span>
-        الهويات · 7
+        7 تصاميم
         ${icon('chev', 'arrow ic--sm')}
       </button>
     </div>`;
